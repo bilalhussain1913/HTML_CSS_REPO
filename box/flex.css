@@ -1,0 +1,29 @@
+.container {
+    display: flex;
+    gap: 100px;
+}
+
+.a{
+    height: 250px;
+    width: 250px;
+    background-image: url("cute.jpg");
+    background-size: cover;
+    border: 5px red solid;
+    
+}
+.a,.b,.c:hover{
+    cursor: pointer;
+}
+.a:hover{
+    height: 500px;
+}
+
+.a:hover ~ .c{
+    display: none;
+}
+.c:hover{
+    box-shadow: 0 0 500px rgb(236, 29, 43);
+}
+
+
+
