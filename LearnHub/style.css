@@ -1,0 +1,203 @@
+*{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+/* Header desing */
+.header{
+    color: white;
+    height: 70px;
+    background-color: rgb(107, 40, 189);
+}
+
+/* logo  */
+.logo{
+    width: 250px;
+    position: relative;
+    left: 70px;
+    gap: 4px;
+    display: flex;  
+}
+.box{
+    height: 40px;
+    width: 40px;
+    background-color: rgb(69, 16, 176);
+    border-radius: 5px;
+    position: relative;
+    top: 17px;
+    text-align: center;   
+}
+i{
+    position: relative;
+    top: 12px;
+}
+
+/* pages */
+.pages{
+    
+    position: relative;
+    left: 450px;
+    bottom: 50px;
+    width: 805px;
+    display: flex;
+    justify-content: space-around;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+
+/* -- Footer -- */
+.footer{
+    
+    color: white;
+    display: flex;
+    justify-content: center;
+    height: 50px;
+    background-color: rgb(3, 3, 109);
+
+} 
+
+
+/* -- Main -- */
+/* -- Welcome section -- */
+.welcome{
+    text-align: center;
+    color: white; 
+    background-color: rgb(235, 104, 68);
+    position: relative;
+    bottom: 21.5px;
+}
+.button{
+    position: relative;
+    bottom: 15px;
+    height: 32px;
+    width: 130px;
+    border: 0px;
+    border-radius: 5px;
+    background-color: rgb(255, 242, 0);
+}
+
+/* About Section Style */
+.about{
+    height: 180px;
+    background-color: whitesmoke;
+    position: relative;
+    bottom: 22px;
+    display: flex;
+    gap: 470px;
+}
+.paragraph{
+    height: 150px;
+    width: 390px; 
+    position: relative;
+    left: 70px;
+}
+
+.photo{
+    height: 130px;
+    width: 320px;
+    text-align: center;
+    background-color:lightgray;
+    border: 2px dashed black;
+    position: relative;
+    top: 25px;
+}
+
+/* Services Section design */
+.container{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.web-design, .responsive, .css-style{
+    padding-top: 30px;
+    text-align: center;
+    position: relative;
+    bottom: 20px;
+    height: 200px;
+    width: 230px;
+    border-radius: 50px;
+}
+.web-design{
+    background-color: rgb(69, 3, 183);
+}
+.css-style{
+    background-color: rgb(7, 116, 7);
+}
+.responsive{
+    background-color: orangered;
+}
+.service-icon{
+    height: 55px;
+    width: 55px;
+    background-color: white;
+    border-radius: 50%;
+    position: relative;
+    left: 90px;
+}
+
+/* --Gallery and Contact Section design --*/
+.gallery-contact{
+    height: 350px;
+    display: flex;
+    justify-content: space-around;
+}
+.gallery, .contact{
+    width: 400px;
+    height: 300px;
+    text-align: center;
+}
+.gallery-orientation{
+    padding-left: 30px;
+    height: 280px;
+    width: 400px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    flex-wrap: wrap;
+}
+.gallery-orientation .photo{
+    height: 100px;
+    width: 130px;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+}
+.gallery-orientation .photo i{
+    font-size: 30px;
+}
+
+
+/* contact section */
+.form{
+    background-color: whitesmoke;
+    text-align: left;
+    height: 235px;
+    border-radius: 20px;
+    padding-top: 25px;
+    padding-left: 15px;
+
+}
+.text{
+    width: 360px;
+    border-radius: 10px;
+    height: 30px;
+    border: none;
+
+}
+#button{
+    color: white;
+    height: 40px;
+    width: 360px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(107, 40, 189);
+    font-size: medium;
+}
+
+
+
+
+
+
+
